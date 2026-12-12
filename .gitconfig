@@ -13,8 +13,11 @@
 	pager = delta
 [delta]
 	navigate = true    # use n and N to move between diff sections
+	side-by-side = false
+	line-numbers = true
 [diff]
 	colorMoved = default
+	algorithm = histogram
 [filter "lfs"]
 	required = true
 	clean = git-lfs clean %f
@@ -29,16 +32,20 @@
 	diffFilter = delta --color-only
 [merge]
 	tool = vimdiff
-	conflictstyle = diff3
+	conflictStyle = zdiff3
 [pager]
 	branch = false
 [pull]
 	rebase = true
+	ff = only
 [push]
 	default = simple
+	autoSetupRemote = true
 [rebase]
 	autostash = true
 [user]
 	name = Felipe Flores
 	email = felipeguilhermefs@gmail.com
 	signingkey = <key>
+[fetch]
+	prune = true
