@@ -44,8 +44,8 @@ alias glo='git log --oneline --decorate'
 alias glp='git log --stat --patch'
 alias glt='git log --oneline --decorate --graph'
 alias gm='git merge'
-alias gp='git push origin --verbose || git push --verbose --set-upstream origin "$(git branch --show-current)"'
-alias gp!='git push origin --force --verbose'
+alias gp='git push origin --verbose'
+alias gp!='git push origin --force-with-lease --force-if-includes --verbose'
 alias gpd!='git push origin --verbose -d'
 alias gpta='git push origin --verbose --tags'
 alias grb='git rebase'
@@ -76,3 +76,6 @@ alias code="$EDITOR"
 
 # Podman
 alias pod='podman'
+
+# RipGREP
+alias grep='rg'
